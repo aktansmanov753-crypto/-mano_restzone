@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ru" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>MANO — Бассейн • Баня • Зона отдыха | Беш-Кунгей, Бишкек</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            deep: '#0B171E',
+            slatewater: '#132934',
+            lagoon: '#1D4E63',
+            warmstone: '#F6F3EE',
+            sandsoft: '#E7E0D5',
+            ember: '#C26D3A',
+            ink: '#10181C',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      background-color: #F6F3EE;
+      color: #10181C;
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    .font-editorial {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+    .glass-nav {
+      background: rgba(246, 243, 238, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="selection:bg-lagoon selection:text-white pb-20 md:pb-0">
+
+  <!-- Верхняя плашка -->
+  <div class="bg-deep text-sandsoft text-[11px] tracking-wider uppercase py-2 px-4 text-center border-b border-white/10">
+    с. Беш-Кунгей, Бишкек • Почасовая аренда зоны отдыха MANO
+  </div>
+
+  <!-- Навигация -->
+  <header class="sticky top-0 z-40 glass-nav border-b border-sandsoft">
+    <div class="max-w-6xl mx-auto px-5 h-16 md:h-20 flex items-center justify-between">
+      <a href="#" class="flex flex-col leading-none">
+        <span class="font-editorial text-2xl md:text-3xl font-bold tracking-[0.14em] text-deep">MANO</span>
+        <span class="text-[9px] md:text-[10px] tracking-[0.2em] text-lagoon uppercase mt-1">Бассейн • Баня • Зона отдыха</span>
+      </a>
+
+      <!-- Десктоп меню -->
+      <nav class="hidden md:flex items-center gap-7 text-xs uppercase tracking-[0.15em] text-ink/80">
+        <a href="#features" class="hover:text-lagoon transition">Комплекс</a>
+        <a href="#packages" class="hover:text-lagoon transition">Аренда и тарифы</a>
+        <a href="#gallery" class="hover:text-lagoon transition">Фото</a>
+        <a href="#booking" class="hover:text-lagoon transition">Локация и бронь</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="#booking" class="hidden sm:inline-flex items-center justify-center px-5 py-2.5 bg-deep text-warmstone text-xs uppercase tracking-[0.15em] hover:bg-lagoon transition">
+          Забронировать
+        </a>
+        <button id="menu-toggle" type="button" aria-label="Открыть меню" class="md:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5 text-deep">
+          <span class="w-6 h-[1.5px] bg-deep transition-all"></span>
+          <span class="w-6 h-[1.5px] bg-deep transition-all"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Мобильное меню -->
+    <div id="mobile-menu" class="hidden md:hidden bg-warmstone border-b border-sandsoft px-6 py-6 space-y-4">
+      <nav class="flex flex-col space-y-3.5 text-sm uppercase tracking-[0.15em] text-ink">
+        <a href="#features" class="mobile-link py-1 border-b border-sandsoft/70">О комплексе</a>
+        <a href="#packages" class="mobile-link py-1 border-b border-sandsoft/70">Аренда и тарифы</a>
+        <a href="#gallery" class="mobile-link py-1 border-b border-sandsoft/70">Галерея фото</a>
+        <a href="#booking" class="mobile-link py-1">2GIS и бронь в WhatsApp</a>
+      </nav>
+      <div class="grid grid-cols-2 gap-2.5 pt-1">
+        <a href="https://2gis.kg/bishkek/geo/70000001066369861" target="_blank" rel="noopener noreferrer" class="block text-center py-3 bg-sandsoft/70 border border-sandsoft text-deep text-xs uppercase tracking-[0.14em] font-semibold">
+          2GIS карта
+        </a>
+        <a href="https://wa.me/996700990888" target="_blank" rel="noopener noreferrer" class="block text-center py-3 bg-emerald-700 text-white text-xs uppercase tracking-[0.14em] font-semibold">
+          WhatsApp бронь
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Главный экран (Hero) -->
+  <section class="relative overflow-hidden bg-slatewater text-warmstone">
+    <div class="max-w-6xl mx-auto px-5 py-12 md:py-20 grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-6 space-y-6 order-2 lg:order-1">
+        <div class="inline-flex items-center gap-2 text-[11px] uppercase tracking-[0.2em] text-sandsoft/80">
+          <span class="w-7 h-[1px] bg-ember"></span>
+          <span>Почасовая аренда • с. Беш-Кунгей</span>
+        </div>
+
+        <h1 class="font-editorial text-4xl sm:text-5xl md:text-6xl font-medium leading-[1.08] text-white">
+          Тёплый бассейн, баня и отдых для компании в MANO
+        </h1>
+
+        <p class="text-sm sm:text-base text-sandsoft/85 leading-relaxed max-w-lg font-light">
+          Большой бассейн с подогревом, жаркая парилка, бильярд, караоке, барбекю, гостевая зона и быстрый WiFi. Идеальное место для отдыха с друзьями, семьёй и праздников.
+        </p>
+
+        <div class="pt-2 flex flex-col sm:flex-row gap-3.5">
+          <a href="#booking" class="px-7 py-4 bg-ember hover:bg-amber-600 text-white text-xs uppercase tracking-[0.18em] text-center font-semibold transition">
+            Забронировать в WhatsApp
+          </a>
+          <a href="https://2gis.kg/bishkek/geo/70000001066369861" target="_blank" rel="noopener noreferrer" class="px-7 py-4 border border-white/30 text-white text-xs uppercase tracking-[0.18em] text-center hover:bg-white/10 transition">
+            Открыть на 2GIS →
+          </a>
+        </div>
+
+        <div class="pt-6 grid grid-cols-3 gap-4 border-t border-white/15">
+          <div>
+            <div class="font-editorial text-2xl sm:text-3xl font-semibold text-white">50.1K</div>
+            <div class="text-[11px] text-sandsoft/75 mt-0.5">Подписчиков в Instagram</div>
+          </div>
+          <div>
+            <div class="font-editorial text-2xl sm:text-3xl font-semibold text-white">Почасово</div>
+            <div class="text-[11px] text-sandsoft/75 mt-0.5">Удобная аренда комплекса</div>
+          </div>
+          <div>
+            <div class="font-editorial text-2xl sm:text-3xl font-semibold text-white">Беш-Кунгей</div>
+            <div class="text-[11px] text-sandsoft/75 mt-0.5">Рядом с Бишкеком</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="lg:col-span-6 order-1 lg:order-2">
+        <div class="relative aspect-[4/5] max-w-md mx-auto lg:max-w-none overflow-hidden rounded-t-[140px] sm:rounded-t-[180px] shadow-2xl border border-white/15">
+          <img
+            src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1000&q=85"
+            alt="Бассейн и зона отдыха MANO"
+            class="w-full h-full object-cover"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-deep/75 via-transparent to-transparent"></div>
+          <div class="absolute bottom-5 left-5 right-5 bg-warmstone/95 text-deep backdrop-blur px-5 py-3.5 flex items-center justify-between">
+            <div>
+              <div class="text-[10px] uppercase tracking-[0.2em] text-lagoon font-semibold">@mano_restzone</div>
+              <div class="font-editorial text-lg text-deep">Бронь через WhatsApp по кнопке</div>
+            </div>
+            <a href="https://wa.me/996700990888" target="_blank" rel="noopener noreferrer" class="text-deep text-lg font-bold">→</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Преимущества и зоны комплекса -->
+  <section id="features" class="py-16 md:py-24 max-w-6xl mx-auto px-5">
+    <div class="max-w-2xl mb-12">
+      <div class="text-[11px] uppercase tracking-[0.24em] text-lagoon mb-2">Что входит в отдых</div>
+      <h2 class="font-editorial text-3xl sm:text-5xl text-deep leading-tight">
+        Всё для комфортного отдыха в одном комплексе
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="bg-white border border-sandsoft p-6">
+        <div class="text-2xl mb-3">🌊</div>
+        <h3 class="font-editorial text-2xl text-deep mb-1.5">Большой бассейн с подогревом</h3>
+        <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
+          Комфортная температура воды и просторная акватория для расслабленного плавания в любое время года.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sandsoft p-6">
+        <div class="text-2xl mb-3">🔥</div>
+        <h3 class="font-editorial text-2xl text-deep mb-1.5">Парилка и баня</h3>
+        <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
+          Настоящий жаркий пар и контраст с бассейном для восстановления сил и хорошего настроения.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sandsoft p-6">
+        <div class="text-2xl mb-3">🎱</div>
+        <h3 class="font-editorial text-2xl text-deep mb-1.5">Бильярд и развлечения</h3>
+        <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
+          Активный досуг для компании: сыграйте партию в бильярд или включите любимые треки.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sandsoft p-6">
+        <div class="text-2xl mb-3">🎤</div>
+        <h3 class="font-editorial text-2xl text-deep mb-1.5">Караоке и праздники</h3>
+        <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
+          Отлично подходит для дней рождений, встреч друзей и душевных вечеров в караоке.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sandsoft p-6">
+        <div class="text-2xl mb-3">🍖</div>
+        <h3 class="font-editorial text-2xl text-deep mb-1.5">Барбекю и гостевая зона</h3>
+        <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
+          Уютная зона для отдыха компании, общения за столом и приготовления блюд на мангале / барбекю.
+        </p>
+      </div>
+
+      <div class="bg-white border border-sandsoft p-6">
+        <div class="text-2xl mb-3">📶</div>
+        <h3 class="font-editorial text-2xl text-deep mb-1.5">WiFi и почасовая аренда</h3>
+        <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed">
+          Гибкая почасовая бронь под ваш график и стабильный WiFi для гостей комплекса.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Форматы аренды и доп. опции -->
+  <section id="packages" class="py-16 md:py-24 bg-sandsoft/45 border-y border-sandsoft">
+    <div class="max-w-6xl mx-auto px-5">
+      <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-4">
+        <div>
+          <div class="text-[11px] uppercase tracking-[0.24em] text-lagoon mb-2">Варианты бронирования</div>
+          <h2 class="font-editorial text-3xl sm:text-5xl text-deep">Форматы отдыха</h2>
+        </div>
+        <p class="text-xs text-ink/75 max-w-sm">
+          Выберите формат отдыха — актуальные тарифы и свободные часы уточняйте в WhatsApp.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div class="bg-warmstone border border-sandsoft p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="font-editorial text-2xl text-deep">Почасовая аренда комплекса</h3>
+              <span class="text-xs font-semibold text-lagoon whitespace-nowrap pt-1">Почасово</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed mb-4">
+              Бассейн с подогревом, парилка, гостевая зона, WiFi — удобный формат для семейного и дружеского отдыха.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-sandsoft flex justify-end">
+            <button type="button" onclick="pickFormat('Почасовая аренда комплекса')" class="text-xs uppercase tracking-[0.15em] text-deep font-semibold hover:text-lagoon transition">
+              Забронировать →
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-warmstone border border-sandsoft p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="font-editorial text-2xl text-deep">Отдых для компании / День рождения</h3>
+              <span class="text-xs font-semibold text-lagoon whitespace-nowrap pt-1">Караоке • Бильярд</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed mb-4">
+              Просторный отдых с доступом к караоке, бильярду, зоне барбекю, бассейну и бане.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-sandsoft flex justify-end">
+            <button type="button" onclick="pickFormat('Отдых для компании / День рождения')" class="text-xs uppercase tracking-[0.15em] text-deep font-semibold hover:text-lagoon transition">
+              Забронировать →
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-warmstone border border-sandsoft p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="font-editorial text-2xl text-deep">Барбекю и вечерний релакс</h3>
+              <span class="text-xs font-semibold text-lagoon whitespace-nowrap pt-1">Вечерний формат</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed mb-4">
+              Тёплая вода, баня и уютная атмосфера в с. Беш-Кунгей в нескольких минутах от города.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-sandsoft flex justify-end">
+            <button type="button" onclick="pickFormat('Барбекю и вечерний релакс')" class="text-xs uppercase tracking-[0.15em] text-deep font-semibold hover:text-lagoon transition">
+              Забронировать →
+            </button>
+          </div>
+        </div>
+
+        <div class="bg-warmstone border border-sandsoft p-6 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4 mb-2">
+              <h3 class="font-editorial text-2xl text-deep">Уточнить свободные часы и прайс</h3>
+              <span class="text-xs font-semibold text-lagoon whitespace-nowrap pt-1">Онлайн</span>
+            </div>
+            <p class="text-xs sm:text-sm text-ink/75 font-light leading-relaxed mb-4">
+              Напишите желаемую дату, время и количество гостей — быстро подскажем наличие и стоимость.
+            </p>
+          </div>
+          <div class="pt-3 border-t border-sandsoft flex justify-end">
+            <button type="button" onclick="pickFormat('Уточнить свободные часы и прайс')" class="text-xs uppercase tracking-[0.15em] text-deep font-semibold hover:text-lagoon transition">
+              Уточнить →
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Галерея -->
+  <section id="gallery" class="py-16 md:py-24 max-w-6xl mx-auto px-5">
+    <div class="text-center max-w-xl mx-auto mb-12">
+      <div class="text-[11px] uppercase tracking-[0.24em] text-lagoon mb-2">Атмосфера MANO</div>
+      <h2 class="font-editorial text-3xl sm:text-5xl text-deep mb-3">Зоны отдыха и релакса</h2>
+      <p class="text-xs sm:text-sm text-ink/75 font-light">
+        Нажмите на любое фото, чтобы рассмотреть детали.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-5">
+      <div class="gallery-item group relative aspect-[4/3] overflow-hidden bg-sandsoft cursor-pointer" data-caption="Зона отдыха и шезлонги у бассейна">
+        <img src="https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80" alt="Зона отдыха" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+      </div>
+
+      <div class="gallery-item group relative aspect-[4/3] overflow-hidden bg-sandsoft cursor-pointer" data-caption="Бассейн с подогревом">
+        <img src="https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?auto=format&fit=crop&w=900&q=80" alt="Бассейн" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+      </div>
+
+      <div class="gallery-item group relative aspect-[4/3] overflow-hidden bg-sandsoft cursor-pointer" data-caption="Баня и парилка">
+        <img src="https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=80" alt="Баня" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+      </div>
+
+      <div class="gallery-item group relative aspect-[4/3] overflow-hidden bg-sandsoft cursor-pointer" data-caption="Гостевая зона для компании">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80" alt="Гостевая зона" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+      </div>
+
+      <div class="gallery-item group relative aspect-[4/3] overflow-hidden bg-sandsoft cursor-pointer" data-caption="Бильярд и досуг">
+        <img src="https://images.unsplash.com/photo-1611996575249-a7949e2095f9?auto=format&fit=crop&w=900&q=80" alt="Бильярд" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+      </div>
+
+      <div class="gallery-item group relative aspect-[4/3] overflow-hidden bg-sandsoft cursor-pointer" data-caption="Вечерний отдых и праздники в MANO">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Праздники в MANO" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Локация 2GIS и бронь в WhatsApp -->
+  <section id="booking" class="py-16 md:py-24 bg-sandsoft/50 border-t border-sandsoft">
+    <div class="max-w-6xl mx-auto px-5 grid grid-cols-1 lg:grid-cols-12 gap-10">
+
+      <div class="lg:col-span-5 space-y-6">
+        <div class="text-[11px] uppercase tracking-[0.24em] text-lagoon">Контакты и локация</div>
+        <h2 class="font-editorial text-3xl sm:text-5xl text-deep">MANO — Беш-Кунгей</h2>
+        <p class="text-sm text-ink/80 font-light leading-relaxed">
+          Посмотрите точный маршрут в 2GIS или отправьте заявку на бронь в WhatsApp по номеру <strong>+996 700 990 888</strong>.
+        </p>
+
+        <div class="space-y-3.5 pt-2 text-sm">
+          <div class="p-4 bg-warmstone border border-sandsoft">
+            <div class="text-[10px] uppercase tracking-[0.2em] text-lagoon font-semibold">Адрес и карта 2GIS</div>
+            <div class="text-deep font-medium mt-1">с. Беш-Кунгей • Зона отдыха MANO</div>
+            <a href="https://2gis.kg/bishkek/geo/70000001066369861" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 mt-2.5 px-4 py-2 bg-deep text-warmstone text-xs uppercase tracking-[0.14em] hover:bg-lagoon transition">
+              <span>Открыть на 2GIS</span>
+              <span>↗</span>
+            </a>
+          </div>
+
+          <div class="p-4 bg-warmstone border border-sandsoft">
+            <div class="text-[10px] uppercase tracking-[0.2em] text-lagoon font-semibold">WhatsApp для бронирования</div>
+            <a href="https://wa.me/996700990888" target="_blank" rel="noopener noreferrer" class="text-emerald-800 font-semibold mt-1 inline-block hover:underline">
+              +996 700 990 888 →
+            </a>
+          </div>
+
+          <div class="p-4 bg-warmstone border border-sandsoft">
+            <div class="text-[10px] uppercase tracking-[0.2em] text-lagoon font-semibold">Instagram</div>
+            <a href="https://instagram.com/mano_restzone" target="_blank" rel="noopener noreferrer" class="text-deep font-medium mt-1 inline-block hover:underline">
+              @mano_restzone →
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Форма бронирования -->
+      <div class="lg:col-span-7 bg-warmstone border border-sandsoft p-6 sm:p-10 shadow-sm">
+        <div class="text-[11px] uppercase tracking-[0.22em] text-lagoon mb-1">Быстрая бронь</div>
+        <h3 class="font-editorial text-2xl sm:text-3xl text-deep mb-6">Забронировать время отдыха</h3>
+
+        <form id="booking-form" class="space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[11px] uppercase tracking-wider text-ink/70 mb-1.5">Ваше имя</label>
+              <input id="guest-name" type="text" placeholder="Например: Азирет" class="w-full px-4 py-3 bg-white border border-sandsoft text-sm focus:outline-none focus:border-lagoon" />
+            </div>
+            <div>
+              <label class="block text-[11px] uppercase tracking-wider text-ink/70 mb-1.5">Дата и желаемое время</label>
+              <input id="guest-time" type="text" placeholder="Например: Суббота с 16:00 до 20:00" class="w-full px-4 py-3 bg-white border border-sandsoft text-sm focus:outline-none focus:border-lagoon" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-[11px] uppercase tracking-wider text-ink/70 mb-1.5">Формат отдыха</label>
+              <select id="guest-format" class="w-full px-4 py-3 bg-white border border-sandsoft text-sm focus:outline-none focus:border-lagoon">
+                <option value="Почасовая аренда комплекса">Почасовая аренда комплекса</option>
+                <option value="Отдых для компании / День рождения">Отдых для компании / День рождения</option>
+                <option value="Барбекю и вечерний релакс">Барбекю и вечерний релакс</option>
+                <option value="Уточнить свободные часы и прайс">Уточнить свободные часы и прайс</option>
+              </select>
+            </div>
+            <div>
+              <label class="block text-[11px] uppercase tracking-wider text-ink/70 mb-1.5">Примерное число гостей</label>
+              <input id="guest-count" type="text" placeholder="Например: 8–10 человек" class="w-full px-4 py-3 bg-white border border-sandsoft text-sm focus:outline-none focus:border-lagoon" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-[11px] uppercase tracking-wider text-ink/70 mb-1.5">Пожелания (баня, караоке, бильярд, барбекю)</label>
+            <textarea id="guest-note" rows="3" placeholder="Напишите ваши пожелания..." class="w-full px-4 py-3 bg-white border border-sandsoft text-sm focus:outline-none focus:border-lagoon"></textarea>
+          </div>
+
+          <button type="submit" class="w-full py-4 bg-emerald-700 hover:bg-emerald-800 text-white text-xs uppercase tracking-[0.2em] font-semibold transition flex items-center justify-center gap-2">
+            <span>Отправить бронь в WhatsApp</span>
+            <span>→</span>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Нижняя панель для мобильных -->
+  <div class="fixed bottom-0 inset-x-0 md:hidden bg-warmstone/95 backdrop-blur border-t border-sandsoft p-3 z-40 flex gap-2">
+    <a href="https://2gis.kg/bishkek/geo/70000001066369861" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 bg-deep text-warmstone text-center text-xs uppercase tracking-wider font-medium">
+      2GIS карта
+    </a>
+    <a href="https://wa.me/996700990888" target="_blank" rel="noopener noreferrer" class="flex-1 py-3 bg-emerald-700 text-white text-center text-xs uppercase tracking-wider font-semibold">
+      WhatsApp бронь
+    </a>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-deep text-sandsoft/75 py-10 px-5 text-xs">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div>
+        <span class="font-editorial text-xl tracking-[0.14em] text-white">MANO</span>
+        <span class="ml-2 text-[10px] uppercase tracking-[0.18em] text-sandsoft/60">Бассейн • Баня • Зона отдыха</span>
+      </div>
+      <div class="text-center sm:text-right text-[11px]">
+        <a href="https://2gis.kg/bishkek/geo/70000001066369861" target="_blank" rel="noopener noreferrer" class="underline hover:text-white">2GIS</a>
+        <span class="mx-1.5">•</span>
+        <span>+996 700 990 888</span>
+        <span class="mx-1.5">•</span>
+        <span>@mano_restzone</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="fixed inset-0 bg-deep/90 hidden items-center justify-center p-4 z-50" onclick="closeLightbox()">
+    <div class="max-w-lg w-full space-y-3" onclick="event.stopPropagation()">
+      <img id="lightbox-img" src="" alt="Просмотр фото" class="w-full max-h-[75vh] object-contain mx-auto border border-white/20" />
+      <div class="flex items-center justify-between text-white text-xs">
+        <span id="lightbox-caption" class="font-light"></span>
+        <button type="button" onclick="closeLightbox()" class="uppercase tracking-widest text-sandsoft hover:text-white">Закрыть ✕</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MANO_WHATSAPP = "996700990888";
+
+    const menuToggle = document.getElementById('menu-toggle');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuToggle.addEventListener('click', () => mobileMenu.classList.toggle('hidden'));
+    document.querySelectorAll('.mobile-link').forEach(link => {
+      link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+    });
+
+    function pickFormat(formatName) {
+      document.getElementById('guest-format').value = formatName;
+      document.getElementById('booking').scrollIntoView({ behavior: 'smooth' });
+    }
+
+    document.getElementById('booking-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const name = document.getElementById('guest-name').value.trim() || 'Не указано';
+      const time = document.getElementById('guest-time').value.trim() || 'По согласованию';
+      const format = document.getElementById('guest-format').value;
+      const count = document.getElementById('guest-count').value.trim() || 'Уточняется';
+      const note = document.getElementById('guest-note').value.trim();
+
+      let msg = `Здравствуйте! Хочу забронировать отдых в MANO (@mano_restzone):\n\n• Имя: ${name}\n• Формат: ${format}\n• Дата и время: ${time}\n• Гостей: ${count}`;
+      if (note) {
+        msg += `\n• Пожелания: ${note}`;
+      }
+
+      const url = `https://wa.me/${MANO_WHATSAPP}?text=${encodeURIComponent(msg)}`;
+      window.open(url, '_blank');
+    });
+
+    const lightbox = document.getElementById('lightbox');
+    const lightboxImg = document.getElementById('lightbox-img');
+    const lightboxCaption = document.getElementById('lightbox-caption');
+
+    document.querySelectorAll('.gallery-item').forEach(item => {
+      item.addEventListener('click', () => {
+        lightboxImg.src = item.querySelector('img').src;
+        lightboxCaption.textContent = item.dataset.caption || '';
+        lightbox.classList.remove('hidden');
+        lightbox.classList.add('flex');
+      });
+    });
+
+    function closeLightbox() {
+      lightbox.classList.add('hidden');
+      lightbox.classList.remove('flex');
+    }
+  </script>
+</body>
+</html>
